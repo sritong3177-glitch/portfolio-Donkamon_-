@@ -3,18 +3,7 @@
 **จัดทำโดย:**
 * Donkamon Patsriruang (เลขที่ 7)
 * Sirivimon Kamunee (เลขที่ 19)
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="ใส่ชื่อไฟล์รูปคนที่1.jpg" width="220" /><br />
-      <b>Donkamon Patsriruang (เลขที่ 7)</b>
-    </td>
-    <td align="center" width="50%">
-      <img src="ใส่ชื่อไฟล์รูปคนที่2.jpg" width="220" /><br />
-      <b>Sirivimon Kamunee (เลขที่ 19)</b>
-    </td>
-  </tr>
-</table>
+(https://github.com...))
 
 
   
