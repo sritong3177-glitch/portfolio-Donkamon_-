@@ -3,8 +3,8 @@
 **จัดทำโดย:**
 * Donkamon Patsriruang (เลขที่ 7)
 * Sirivimon Kamunee (เลขที่ 19)
+![รูปโปรไฟล์](ชื่อไฟล์รูปภาพ.jpg)
 
----
 
 ## 👤 ประวัติส่วนตัว
 * **ชื่อ-นามสกุล:** Donkamon Patsriruang (เลขที่ 7)
