@@ -4,7 +4,6 @@
 * Donkamon Patsriruang (เลขที่ 7)
 * Sirivimon Kamunee (เลขที่ 19)
 
-https://github.com/sritong3177-glitch/-sritong3177-glitch.github.io
 
 
 
