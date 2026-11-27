@@ -5,23 +5,19 @@
 * Sirivimon Kamunee (เลขที่ 19)
 <table>
   <tr>
-    <td align="center">
-      <img src="IMG_2407.jpeg" width="250"><br>
+    <td align="center" width="50%">
+      <img src="ใส่ชื่อไฟล์รูปคนที่1.jpg" width="220" /><br />
       <b>Donkamon Patsriruang (เลขที่ 7)</b>
     </td>
-    <td align="center">
-      <img src="att.G-b19EulGuA8C_dFLHW8tTB6oIV35oFoZypHW32GLmU.jpeg" width="250"><br>
+    <td align="center" width="50%">
+      <img src="ใส่ชื่อไฟล์รูปคนที่2.jpg" width="220" /><br />
       <b>Sirivimon Kamunee (เลขที่ 19)</b>
     </td>
   </tr>
 </table>
 
-    <td align="center">
-      <img src="att.G-b19EulGuA8C_dFLHW8tTB6olV35oFoZypHW32GLmU.jpeg" width="250"><br>
-      <b>Sirivimon Kamunee (เลขที่ 19)</b>
-    </td>
-  </tr>
-</table>
+
+  
 
 
 
