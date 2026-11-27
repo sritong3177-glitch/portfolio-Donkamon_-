@@ -3,8 +3,18 @@
 **จัดทำโดย:**
 * Donkamon Patsriruang (เลขที่ 7)
 * Sirivimon Kamunee (เลขที่ 19)
-![รูปที่ 1](IMG_2407.jpeg)
-![รูปที่ 2](att.G-b19EulGuA8C_dFLHW8tTB6olV35oFoZypHW32GL.jpeg)
+<table>
+  <tr>
+    <td align="center">
+      <img src="IMG_2407.jpeg" width="250"><br>
+      <b>Donkamon Patsriruang (เลขที่ 7)</b>
+    </td>
+    <td align="center">
+      <img src="att.G-b19EulGuA8C_dFLHW8tTB6olV35oFoZypHW32GL.jpeg" width="250"><br>
+      <b>Sirivimon Kamunee (เลขที่ 19)</b>
+    </td>
+  </tr>
+</table>
 
 
 
@@ -12,8 +22,7 @@
 * **ชื่อ-นามสกุล:** Donkamon Patsriruang (เลขที่ 7)
 * **ชื่อ-นามสกุล:** Sirivimon Kamunee (เลขที่ 19)
 * **สถานศึกษา:** โรงเรียนทุ่งใหญ่เฉลิมราชอนุสรณ์รัชมังคลาภิเษก ระดับการศึกษามัธยมศึกษาม.1-ม.6
-![รูปที่ 1](IMG_2407.jpeg)
-![รูปที่ 2](att.G-b19EulGuA8C_dFLHW8tTB6olV35oFoZypHW32GL.jpeg)
+
 
 
 ## 🎓 ประวัติการศึกษา
